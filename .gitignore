@@ -1,0 +1,62 @@
+# =========================
+# ENV & SECRETS
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# NODE MODULES
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# BUILD OUTPUTS
+# =========================
+dist/
+build/
+.vite/
+
+# =========================
+# UPLOADS & TEMP FILES
+# =========================
+uploads/*
+!uploads/.gitkeep
+
+# =========================
+# LOG FILES
+# =========================
+logs/
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# =========================
+# EDITORS & IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# CACHE & COVERAGE
+# =========================
+.cache/
+coverage/
+
+# =========================
+# PYTHON (if used later)
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
